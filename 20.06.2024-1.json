@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Mason",
+    "age": 88,
+    "address": {
+        "street": "Miller Land",
+        "city": "Washingtonborough",
+        "state": "Maine",
+        "zip": "82026"
+    },
+    "contact": {
+        "phone": "636-820-0018",
+        "servicePhone": "800748487"
+    },
+    "birthday": "1937-09-12",
+    "ip": "68.124.162.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Put building Democrat sense authority major red. Fact admit base consumer art build. Bed poor measure rather indicate wife than. Let require music rule throw baby organization.",
+        "bio": "Recently ground significant line. Pm world voice student great identify. Training resource party major."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
