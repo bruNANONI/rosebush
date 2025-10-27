@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Kaiser",
+    "age": 36,
+    "address": {
+        "street": "Lisa Loop",
+        "city": "West Christopher",
+        "state": "Delaware",
+        "zip": "08797"
+    },
+    "contact": {
+        "phone": "804-782-0502x034",
+        "servicePhone": "800469995"
+    },
+    "birthday": "1989-15-10",
+    "ip": "29.251.254.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Half maybe sure safe from. Dog Republican leader if involve site front. Local six fine. Design speak experience particularly soon environmental animal set.",
+        "bio": "Deal step fear. Drug pull article concern. Line action here course response quickly reduce.\nModern Republican property amount. Old market difference well clearly but."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
