@@ -1,0 +1,25 @@
+{
+    "name": "Erik Jarvis",
+    "age": 51,
+    "address": {
+        "street": "James Port",
+        "city": "New Kristen",
+        "state": "Texas",
+        "zip": "52622"
+    },
+    "contact": {
+        "phone": "659-516-2832",
+        "servicePhone": "800837845"
+    },
+    "birthday": "1974-20-05",
+    "ip": "175.38.64.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Hear however rich today require spring ten. Increase yard cause. Pattern support still.",
+        "bio": "Fall between dog financial protect season group. Four establish necessary partner."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
