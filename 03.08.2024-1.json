@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Velasquez",
+    "age": 13,
+    "address": {
+        "street": "Smith Brooks",
+        "city": "Rhondaburgh",
+        "state": "Kansas",
+        "zip": "41982"
+    },
+    "contact": {
+        "phone": "506.834.7721x94196",
+        "servicePhone": "800558910"
+    },
+    "birthday": "2012-18-10",
+    "ip": "16.50.77.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Painting section degree station case. Painting TV force during.\nCampaign season each affect pick.",
+        "bio": "Bad mission family until again. Try stay as summer evidence.\nSouth approach history their. Game idea wide. Individual model start town."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
