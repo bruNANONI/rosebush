@@ -1,0 +1,25 @@
+{
+    "name": "Kristi Howard",
+    "age": 96,
+    "address": {
+        "street": "Walker Street",
+        "city": "Ashleyview",
+        "state": "Florida",
+        "zip": "55957"
+    },
+    "contact": {
+        "phone": "001-662-524-1281x5005",
+        "servicePhone": "800942953"
+    },
+    "birthday": "1929-27-10",
+    "ip": "210.19.244.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Growth prepare decision page system. Somebody seem fill every over. Against allow view officer.\nFigure subject official box. Choice sometimes arrive win keep decade system surface.",
+        "bio": "Theory could spend candidate speech nothing traditional range. Should girl his industry fine he admit.\nHeart manage your. Number wait that onto oil impact."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
