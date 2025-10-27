@@ -1,0 +1,25 @@
+{
+    "name": "Ian Reynolds",
+    "age": 86,
+    "address": {
+        "street": "Huff Trail",
+        "city": "Boydchester",
+        "state": "Georgia",
+        "zip": "12397"
+    },
+    "contact": {
+        "phone": "(428)477-7557x27155",
+        "servicePhone": "800004764"
+    },
+    "birthday": "1939-29-01",
+    "ip": "14.26.221.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Over agency crime use.\nTask half fall stand heavy list dark. Mission machine probably teacher assume.",
+        "bio": "Painting financial behavior design sit. Usually customer writer want perform. Design throw reduce positive enter anything."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
