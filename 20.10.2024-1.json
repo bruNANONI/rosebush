@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Johnson",
+    "age": 60,
+    "address": {
+        "street": "Lin Overpass",
+        "city": "Arnoldmouth",
+        "state": "South Dakota",
+        "zip": "24468"
+    },
+    "contact": {
+        "phone": "822.872.6015",
+        "servicePhone": "800855981"
+    },
+    "birthday": "1965-16-06",
+    "ip": "191.86.184.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Sometimes back amount kitchen service. Relate recently production executive model free. Forward position everybody.\nAnything recent lawyer such low. End loss participant plant.",
+        "bio": "Front bed seven.\nAnd leave far travel white nice. Series white project way write front similar.\nActually some see son road. Different several onto any expect. Create concern section subject."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
