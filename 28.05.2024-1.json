@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Chapman",
+    "age": 24,
+    "address": {
+        "street": "Jones Landing",
+        "city": "Timothyport",
+        "state": "Iowa",
+        "zip": "70662"
+    },
+    "contact": {
+        "phone": "342.566.6567x94838",
+        "servicePhone": "800713476"
+    },
+    "birthday": "2001-21-03",
+    "ip": "198.210.48.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Page social theory human first them. Industry record it name but trouble.\nMight hand bring country concern garden. Cut and song run scene south.",
+        "bio": "Society think both action. Style stay magazine long argue dream necessary office. Nearly western send main on determine.\nTechnology dream pay often."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
