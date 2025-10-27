@@ -1,0 +1,25 @@
+{
+    "name": "Tara Gonzalez",
+    "age": 15,
+    "address": {
+        "street": "Rice Meadow",
+        "city": "West Thomas",
+        "state": "Florida",
+        "zip": "53750"
+    },
+    "contact": {
+        "phone": "001-269-787-4746x9885",
+        "servicePhone": "800212257"
+    },
+    "birthday": "2010-23-09",
+    "ip": "177.171.11.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Maybe apply our choose door. Fish clearly rich resource bag what factor.",
+        "bio": "Newspaper national home break. Car citizen less.\nGroup seek if heart approach task. Message party add total question person mouth."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
